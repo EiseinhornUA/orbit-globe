@@ -1,0 +1,10 @@
+# Backend: catalogue builder, local server and tests (Python 3.12).
+# The Modal image installs only fastapi and httpx (see app.py).
+fastapi==0.115.6
+httpx==0.28.1
+uvicorn
+sgp4
+defusedxml
+# tests only
+pytest
+astropy

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbit Globe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="globe"></div>
+
+  <aside id="panel" aria-label="Catalogue controls">
+    <header>
+      <h1>Orbit Globe</h1>
+      <button id="panel-toggle" type="button" aria-expanded="true" aria-controls="panel-body">Hide</button>
+    </header>
+    <div id="panel-body">
+      <p id="counter" data-testid="counter">Loading catalogue…</p>
+
+      <label class="field" for="search">Find an object</label>
+      <input id="search" type="search" placeholder="Name or NORAD number" autocomplete="off">
+      <ul id="results" data-testid="results"></ul>
+
+      <section>
+        <h2>Show</h2>
+        <div id="filter-categories" class="checks"></div>
+        <label class="check"><input type="checkbox" id="filter-military"> <span>Military only</span> <small id="military-count"></small></label>
+      </section>
+
+      <section>
+        <h2>Orbit</h2>
+        <div id="filter-orbits" class="checks"></div>
+      </section>
+
+      <section>
+        <h2>Group</h2>
+        <label class="field" for="filter-family">Constellation or series</label>
+        <select id="filter-family"></select>
+        <label class="field" for="filter-owner">Owner</label>
+        <select id="filter-owner"></select>
+      </section>
+
+      <section>
+        <h2>Map</h2>
+        <label class="field" for="base-layer">Imagery</label>
+        <select id="base-layer">
+          <option value="esri">Esri World Imagery (street level)</option>
+          <option value="sentinel">Sentinel-2 cloudless 2024 (10 m)</option>
+          <option value="bluemarble">NASA Blue Marble (500 m)</option>
+        </select>
+        <label class="check"><input type="checkbox" id="toggle-sun" checked> <span>Sun lighting</span></label>
+        <label class="check"><input type="checkbox" id="toggle-night" checked> <span>City lights at night</span></label>
+        <label class="check" id="toggle-clouds-row" hidden><input type="checkbox" id="toggle-clouds"> <span>Clouds</span> <small id="clouds-date"></small></label>
+      </section>
+
+      <section>
+        <h2>Catalogue</h2>
+        <dl id="stats" data-testid="stats"></dl>
+        <button id="show-no-orbit" type="button" class="link"></button>
+        <p id="sources" class="fine"></p>
+      </section>
+    </div>
+  </aside>
+
+  <aside id="card" data-testid="card" aria-label="Object details" hidden></aside>
+
+  <div id="hud" data-testid="hud" role="status" aria-live="off">Measuring…</div>
+
+  <div id="timebar" aria-label="Time">
+    <span id="clock" data-testid="clock"></span>
+    <div id="speeds" role="group" aria-label="Speed"></div>
+    <button id="time-now" type="button">Now</button>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

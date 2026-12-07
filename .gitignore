@@ -1,0 +1,18 @@
+node_modules/
+dist/
+data/
+__pycache__/
+.pytest_cache/
+.orbit-auth
+test-results/
+playwright-report/
+*.pyc
+.venv/
+frontend/public/cesium/
+
+# private working files, not part of the published project
+progress/
+bake/review/
+bake/SPEND.md
+tools/celestial-review/
+.DS_Store

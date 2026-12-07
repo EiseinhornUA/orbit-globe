@@ -1,0 +1,245 @@
+{
+ "generated_with": "sgp4 2.27, astropy 8.0.3",
+ "cases": [
+  {
+   "note": "ISS, low orbit: ISS (ZARYA)",
+   "elements": {
+    "OBJECT_NAME": "ISS (ZARYA)",
+    "OBJECT_ID": "1998-067A",
+    "EPOCH": "2026-12-06T13:15:39.500064",
+    "MEAN_MOTION": 15.49750766,
+    "ECCENTRICITY": 0.00073145,
+    "INCLINATION": 51.63,
+    "RA_OF_ASC_NODE": 167.0538,
+    "ARG_OF_PERICENTER": 101.4153,
+    "MEAN_ANOMALY": 258.7658,
+    "EPHEMERIS_TYPE": 0,
+    "CLASSIFICATION_TYPE": "U",
+    "NORAD_CAT_ID": 25544,
+    "ELEMENT_SET_NO": 999,
+    "REV_AT_EPOCH": 59847,
+    "BSTAR": 0.00015985305,
+    "MEAN_MOTION_DOT": 8.603e-05,
+    "MEAN_MOTION_DDOT": 0
+   },
+   "samples": [
+    {
+     "time": "2026-12-06T13:15:39Z",
+     "ecef_km": [
+      -2012.0835420048243,
+      -6492.6827942798855,
+      -3.0100793304312075
+     ],
+     "speed_km_s": 7.6604232065160165
+    },
+    {
+     "time": "2026-12-06T14:02:39Z",
+     "ecef_km": [
+      3142.334545579026,
+      6021.0118551866035,
+      -236.68593233761433
+     ],
+     "speed_km_s": 7.6621122827593116
+    },
+    {
+     "time": "2026-12-06T23:15:39Z",
+     "ecef_km": [
+      214.22113752475215,
+      -6674.2836172129955,
+      1244.0068253988713
+     ],
+     "speed_km_s": 7.665346210750518
+    },
+    {
+     "time": "2026-12-08T13:15:39Z",
+     "ecef_km": [
+      -2921.7552634670496,
+      -6113.952296685458,
+      527.8415707818559
+     ],
+     "speed_km_s": 7.660939410419409
+    }
+   ]
+  },
+  {
+   "note": "geostationary: FLTSATCOM 8 (USA 46)",
+   "elements": {
+    "OBJECT_NAME": "FLTSATCOM 8 (USA 46)",
+    "OBJECT_ID": "1989-077A",
+    "EPOCH": "2026-12-06T10:03:00.534816",
+    "MEAN_MOTION": 1.00274223,
+    "ECCENTRICITY": 0.00079922,
+    "INCLINATION": 12.3763,
+    "RA_OF_ASC_NODE": 350.1178,
+    "ARG_OF_PERICENTER": 293.6761,
+    "MEAN_ANOMALY": 67.9282,
+    "EPHEMERIS_TYPE": 0,
+    "CLASSIFICATION_TYPE": "U",
+    "NORAD_CAT_ID": 20253,
+    "ELEMENT_SET_NO": 999,
+    "REV_AT_EPOCH": 26229,
+    "BSTAR": 0,
+    "MEAN_MOTION_DOT": -3.62e-06,
+    "MEAN_MOTION_DDOT": 0
+   },
+   "samples": [
+    {
+     "time": "2026-12-06T10:03:00Z",
+     "ecef_km": [
+      -24653.634502844467,
+      34188.219179798005,
+      271.19960978587284
+     ],
+     "speed_km_s": 3.0756536926308873
+    },
+    {
+     "time": "2026-12-06T10:50:00Z",
+     "ecef_km": [
+      -24472.98525713637,
+      34261.59753955601,
+      2111.96442080653
+     ],
+     "speed_km_s": 3.075190828088152
+    },
+    {
+     "time": "2026-12-06T20:03:00Z",
+     "ecef_km": [
+      -24825.72126700385,
+      33846.212256694205,
+      4248.857049725776
+     ],
+     "speed_km_s": 3.072866140395528
+    },
+    {
+     "time": "2026-12-08T10:03:00Z",
+     "ecef_km": [
+      -24630.384740684673,
+      34202.64719155325,
+      583.9881088425487
+     ],
+     "speed_km_s": 3.0755702871802124
+    }
+   ]
+  },
+  {
+   "note": "medium orbit: NAVSTAR 43 (USA 132)",
+   "elements": {
+    "OBJECT_NAME": "NAVSTAR 43 (USA 132)",
+    "OBJECT_ID": "1997-035A",
+    "EPOCH": "2026-12-06T05:04:26.352768",
+    "MEAN_MOTION": 2.00564941,
+    "ECCENTRICITY": 0.0106883,
+    "INCLINATION": 56.0989,
+    "RA_OF_ASC_NODE": 91.851,
+    "ARG_OF_PERICENTER": 59.5338,
+    "MEAN_ANOMALY": 301.4891,
+    "EPHEMERIS_TYPE": 0,
+    "CLASSIFICATION_TYPE": "U",
+    "NORAD_CAT_ID": 24876,
+    "ELEMENT_SET_NO": 999,
+    "REV_AT_EPOCH": 21540,
+    "BSTAR": 0,
+    "MEAN_MOTION_DOT": -4.3e-07,
+    "MEAN_MOTION_DDOT": 0
+   },
+   "samples": [
+    {
+     "time": "2026-12-06T05:04:26Z",
+     "ecef_km": [
+      13496.151408950805,
+      -22705.910636765948,
+      -1.2033542052320856
+     ],
+     "speed_km_s": 3.895437555002055
+    },
+    {
+     "time": "2026-12-06T05:51:26Z",
+     "ecef_km": [
+      13440.896906952152,
+      -20831.771809914513,
+      8856.994560632922
+     ],
+     "speed_km_s": 3.908315450419375
+    },
+    {
+     "time": "2026-12-06T15:04:26Z",
+     "ecef_km": [
+      -5555.148296768007,
+      17883.74248126943,
+      -19029.962799940397
+     ],
+     "speed_km_s": 3.8537163709530318
+    },
+    {
+     "time": "2026-12-08T05:04:26Z",
+     "ecef_km": [
+      13570.248265747327,
+      -22585.71565865181,
+      1586.0076606084274
+     ],
+     "speed_km_s": 3.8980002197867596
+    }
+   ]
+  },
+  {
+   "note": "highly elliptical: POLAR",
+   "elements": {
+    "OBJECT_NAME": "POLAR",
+    "OBJECT_ID": "1996-013A",
+    "EPOCH": "2026-12-05T19:16:06.550176",
+    "MEAN_MOTION": 1.29845196,
+    "ECCENTRICITY": 0.6648642,
+    "INCLINATION": 80.0672,
+    "RA_OF_ASC_NODE": 224.9659,
+    "ARG_OF_PERICENTER": 203.1685,
+    "MEAN_ANOMALY": 102.0987,
+    "EPHEMERIS_TYPE": 0,
+    "CLASSIFICATION_TYPE": "U",
+    "NORAD_CAT_ID": 23802,
+    "ELEMENT_SET_NO": 999,
+    "REV_AT_EPOCH": 14708,
+    "BSTAR": 0,
+    "MEAN_MOTION_DOT": 3.9e-07,
+    "MEAN_MOTION_DDOT": 0
+   },
+   "samples": [
+    {
+     "time": "2026-12-05T19:16:06Z",
+     "ecef_km": [
+      -38219.35858041041,
+      -33643.21810192324,
+      -1.007821126009923
+     ],
+     "speed_km_s": 2.1038531897278805
+    },
+    {
+     "time": "2026-12-05T20:03:06Z",
+     "ecef_km": [
+      -46247.28465966341,
+      -27207.56992707907,
+      4825.551811591838
+     ],
+     "speed_km_s": 1.8886547548159003
+    },
+    {
+     "time": "2026-12-06T05:16:06Z",
+     "ecef_km": [
+      -56.27894573071318,
+      18610.013811276007,
+      35308.903259608196
+     ],
+     "speed_km_s": 2.956745889442055
+    },
+    {
+     "time": "2026-12-07T19:16:06Z",
+     "ecef_km": [
+      -1485.1254618566488,
+      -8109.937037602074,
+      30664.546937901145
+     ],
+     "speed_km_s": 3.7248232659735283
+    }
+   ]
+  }
+ ]
+}
