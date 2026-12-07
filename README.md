@@ -127,6 +127,24 @@ The frontend tests check positions against Python `sgp4` with `astropy` (within 
 
 Nothing here is endorsed by any of these organisations.
 
+## Similar projects
+
+Plenty of good satellite viewers exist; if you want something mature, start with these. Checked on 7 December 2026.
+
+| Project | Open source | Notes |
+|---|---|---|
+| [KeepTrack](https://app.keeptrack.space) | [AGPL-3.0](https://github.com/thkruz/keeptrack.space) | The most complete open viewer: full catalogue, breakup simulation, analyst tools. |
+| [satvis](https://satvis.space) | [MIT](https://github.com/Flowm/satvis) | CesiumJS + satellite.js like this one, also uses GCAT; pass predictions, offline app. |
+| [StuffInSpace](https://ajmas.github.io/StuffInSpace) | [MIT](https://github.com/ajmas/StuffInSpace) | Maintained fork of the classic Stuff in Space. |
+| [Exosphere](https://exosphere.connectedsystems.academy) | [MIT](https://github.com/Sem-CSA/exosphere) | Cesium; adds space weather, aurora and magnetic field. |
+| [Perigee](https://perigee.info) | [MIT](https://github.com/dlamarre-dev/Perigee) | Three.js; also the Moon, Mars and probes. |
+| [satellitemap.space](https://satellitemap.space) | No | Starlink focus, close-approach search. |
+| [Privateer Wayfinder](https://wayfinder.privateer.com) | No | Conjunctions and glint prediction. |
+| [Spacebook](https://spacebook.com) | No | COMSPOC data with covariance. |
+| [Satellite Tracker 3D](https://satellitetracker3d.com) | No | Space-Track data, GCAT owners, debris filter. |
+
+What Orbit Globe adds, as far as these projects' own pages describe them: hobbyist-observed orbits for classified satellites, labelled stand-ins for the ~17,000 unpublished analyst objects (so the total matches what is actually up there), the "launched but not reported" count, and SGP4 run fully in the vertex shader.
+
 ## Licence
 
 Code: MIT, see `LICENSE`. The data and imagery listed above keep their own terms.
